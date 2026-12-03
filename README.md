@@ -1,4 +1,9 @@
 
+Käivitus command
+```Text
+npm.cmd start
+
+```
 ## Päringud
 
 API aadress on `http://localhost:3300/spare-parts`.
